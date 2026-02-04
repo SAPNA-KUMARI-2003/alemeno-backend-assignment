@@ -1,0 +1,12 @@
+Django>=4.2
+djangorestframework
+psycopg2-binary
+celery[redis]
+redis
+pandas
+openpyxl
+python-dotenv
+drf-spectacular
+pytest
+pytest-django
+gunicorn
